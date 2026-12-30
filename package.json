@@ -1,0 +1,19 @@
+{
+  "name": "mcp-notas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "verificar": "node verificar.ts",
+    "inspector": "npx -y @modelcontextprotocol/inspector@2.21.0 node servidor.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "4.6.7"
+  },
+  "description": "Servidor MCP de notas em TypeScript"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "n1",
+    "title": "Reunião de arranque",
+    "content": "Definir o âmbito da primeira versão e quem aprova as especificações.",
+    "isFavorite": false,
+    "isArchived": false,
+    "categoryId": null,
+    "createdAt": "2026-12-14T09:00:00.000Z",
+    "updatedAt": "2026-12-14T09:00:00.000Z"
+  },
+  {
+    "id": "n2",
+    "title": "Ideias para a formação",
+    "content": "Um projecto real, critérios de aceitação claros e testes antes da entrega.",
+    "isFavorite": false,
+    "isArchived": false,
+    "categoryId": null,
+    "createdAt": "2026-12-18T15:20:00.000Z",
+    "updatedAt": "2026-12-18T15:20:00.000Z"
+  },
+  {
+    "id": "n3",
+    "title": "Lista de compras",
+    "content": "Café, papel para a impressora e marcadores para o quadro.",
+    "isFavorite": false,
+    "isArchived": false,
+    "categoryId": null,
+    "createdAt": "2026-12-17T08:10:00.000Z",
+    "updatedAt": "2026-12-17T08:10:00.000Z"
+  },
+  {
+    "id": "n4",
+    "title": "Rascunho antigo",
+    "content": "Nota arquivada: não deve aparecer nas pesquisas.",
+    "isFavorite": false,
+    "isArchived": true,
+    "categoryId": null,
+    "createdAt": "2026-11-02T11:00:00.000Z",
+    "updatedAt": "2026-11-02T11:00:00.000Z"
+  }
+]

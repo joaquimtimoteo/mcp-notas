@@ -1,0 +1,1 @@
+{ "servers": { "notas": { "type": "stdio", "command": "node", "args": ["servidor.ts"] } } }
